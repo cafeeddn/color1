@@ -1,0 +1,9 @@
+name: color
+version: '1.0-SNAPSHOT'
+main: org.color.Color
+api-version: '1.21'
+
+commands:
+  whale:
+    description: "고래 뒤집기 미니게임을 시작합니다."
+    usage: "/whale start"

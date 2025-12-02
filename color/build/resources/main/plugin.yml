@@ -1,0 +1,4 @@
+name: color
+version: '1.0-SNAPSHOT'
+main: org.color.Color
+api-version: '1.21'
